@@ -2,6 +2,8 @@
 
 **Software Engineer | Backend & Full-Stack | Data Analyst** · Cairo, Egypt
 
+**[Portfolio: omaar003.github.io](https://omaar003.github.io/)** · [LinkedIn](https://www.linkedin.com/in/omar-mahmoud-89030a277) · omarmahmmoudd93@gmail.com
+
 I build backend services in Java/Spring Boot and Node.js, and I use SQL and Python to turn data into decisions.
 
 - Currently looking for junior backend, full-stack and data analyst roles in Cairo
@@ -27,5 +29,6 @@ I build backend services in Java/Spring Boot and Node.js, and I use SQL and Pyth
 
 ## Get in touch
 
+- Portfolio: [omaar003.github.io](https://omaar003.github.io/)
 - Email: omarmahmmoudd93@gmail.com
 - LinkedIn: [omar-mahmoud-89030a277](https://www.linkedin.com/in/omar-mahmoud-89030a277)
